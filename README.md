@@ -31,12 +31,12 @@ Kaggle: "Zomato Restaurants Data" by shrutimehta (`zomato.csv` + `Country-Code.x
 10. Median cost for two is ₹450, while the mean is ₹623, so a few expensive restaurants pull the average up.
 
 ## Charts
-![Top Cities](01_top_cities.png)
-![Top Cuisines](02_top_cuisines.png)
-![Rating Distribution](03_rating_distribution.png)
-![Price vs Rating](04_price_vs_rating.png)
-![Delivery and Booking](05_delivery_booking.png)
-![Region Rating](06_region_rating.png)
+![Top Cities](images/01_top_cities.png)
+![Top Cuisines](images/02_top_cuisines.png)
+![Rating Distribution](images/03_rating_distribution.png)
+![Price vs Rating](images/04_price_vs_rating.png)
+![Delivery and Booking](images/05_delivery_booking.png)
+![Region Rating](images/06_region_rating.png)
 
 ## Limitations
 - The data is a snapshot and shows association, not cause.
