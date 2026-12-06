@@ -31,11 +31,24 @@ Kaggle: "Zomato Restaurants Data" by shrutimehta (`zomato.csv` + `Country-Code.x
 10. Median cost for two is ₹450, while the mean is ₹623, so a few expensive restaurants pull the average up.
 
 ## Charts
+## Charts
+
+### Top 10 Indian Cities by Number of Restaurants
 ![Top Cities](images/01_top_cities.png)
+
+### Top 10 Cuisines in India
 ![Top Cuisines](images/02_top_cuisines.png)
+
+### Rating Distribution
 ![Rating Distribution](images/03_rating_distribution.png)
+
+### Average Rating by Price Range
 ![Price vs Rating](images/04_price_vs_rating.png)
+
+### Online Delivery and Table Booking vs Rating
 ![Delivery and Booking](images/05_delivery_booking.png)
+
+### Delhi NCR vs Other Cities
 ![Region Rating](images/06_region_rating.png)
 
 ## Limitations
